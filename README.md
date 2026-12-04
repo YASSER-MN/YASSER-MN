@@ -18,7 +18,7 @@
 ## Compétences
 
 - **Langages :** Java, TypeScript, JavaScript, Python, SQL, Go, Rust
-- **Web et API :** Spring Boot, Node.js, Express, FastAPI, Flask, React, Next.js, Angular
+- **Web et API :** Spring Boot, Node.js, Express, FastAPI, React, Next.js, Angular
 - **IA générative :** RAG, agents LLM, embeddings, pgvector, ChromaDB
 - **Données et flux :** PostgreSQL, MongoDB, MySQL, Redis, ClickHouse, Kafka, ksqlDB
 - **DevOps et sécurité :** Docker, Git, CI/CD, Grafana, OWASP ASVS, RBAC
